@@ -167,16 +167,35 @@ A frontend recreation inspired by the K72 agency website, featuring responsive l
 
 ---
 
-# 🤝 Collaborative Contributions
+# 🚀 More Projects
 
-I also enjoy contributing to projects beyond my own repositories.
+### 🌱 COMPOSTIQ — Smart Compost Monitoring
 
-| Project | Contribution Area |
-|---|---|
-| [COMPOSTIQ](https://github.com/yashikasingh1307/COMPOSTIQ) | IoT dashboard and automation-related improvements |
-| [LabelLekha](https://github.com/tavleenkaur26/labellekha) | Documentation and report-generation improvements |
-| [ScaleSaathi](https://github.com/tavleenkaur26/scalesaathi) | CSV export and data-mapping improvements |
-| [ML & GenAI with Python](https://github.com/coeai-ai/ML-and-GenAI-with-Python-2026) | Collaborative learning and assignment contributions |
+A smart compost monitoring platform built around an ESP32-based system. Features a responsive dashboard for monitoring compost conditions, viewing sensor history and tracking automated pump and fan activity through a backend connected to ThingSpeak.
+
+**Tech:** React • Vite • Python • FastAPI • ESP32 • ThingSpeak
+
+🔗 [View Repository](https://github.com/yashikasingh1307/COMPOSTIQ)
+
+---
+
+### ⚖️ LabelLekha — Legal Metrology Compliance Scanner
+
+A compliance-scanning application that uses OCR and a rule engine to analyse product labels against India's Legal Metrology Rules. Generates clause-based findings and supports inspection dashboards and PDF/CSV reports.
+
+**Tech:** React • TypeScript • FastAPI • Python • Tesseract OCR • OpenCV • SQLite
+
+🔗 [View Repository](https://github.com/tavleenkaur26/labellekha) · [Live App](https://labellekha.vercel.app)
+
+---
+
+### ⚖️ ScaleSaathi — Weighing Instrument Test & Report Software
+
+A digital test-reporting platform for non-automatic weighing instruments based on OIML R 76. Automates test planning, error calculations, compliance evaluation and report generation with explainable verdicts.
+
+**Tech:** React • Vite • Python • FastAPI • PostgreSQL • SQLAlchemy
+
+🔗 [View Repository](https://github.com/tavleenkaur26/scalesaathi) · [Live App](https://scalesaathi.vercel.app)
 
 ---
 
