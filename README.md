@@ -157,16 +157,6 @@ A digital wellbeing project focused on identifying doomscrolling patterns and en
 
 ---
 
-### 🎨 K72 Agency Website Clone
-
-A frontend recreation inspired by the K72 agency website, featuring responsive layouts, animated SVG elements and scroll-based interactions.
-
-**Tech:** React • Vite • Tailwind CSS • GSAP
-
-🔗 [View Repository](https://github.com/trisha29807-del/K72-clone)
-
----
-
 # 🚀 More Projects
 
 ### 🌱 COMPOSTIQ — Smart Compost Monitoring
